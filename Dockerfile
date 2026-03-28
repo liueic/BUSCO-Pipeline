@@ -1,4 +1,4 @@
-FROM condaforge/mambaforge:24.11.3-2 AS base
+FROM condaforge/miniforge3:26.1.1-3 AS base
 
 LABEL maintainer="liueic"
 LABEL description="BUSCO assembly quality control pipeline"
