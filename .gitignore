@@ -1,0 +1,9 @@
+.nextflow*
+.pixi/*
+busco_downloads/
+results/
+results-stub/
+work/
+data/
+results*
+.vscode/*

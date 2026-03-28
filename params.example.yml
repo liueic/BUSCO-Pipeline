@@ -1,0 +1,22 @@
+input_pattern: "data/input/*.zip"
+outdir: "results"
+workdir: "work"
+
+lineage: "insecta_odb12"
+auto_lineage: false
+offline: false
+busco_mode: "genome"
+busco_download_path: "busco_downloads"
+busco_extra_args: ""
+
+busco_threads: 8
+busco_memory: "32.GB"
+busco_time: "24.h"
+
+max_parallel_busco: 2
+max_cpus: 16
+max_memory: "64.GB"
+max_time: "72.h"
+
+publish_mode: "copy"
+executor_queue_size: 64
