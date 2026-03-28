@@ -1,0 +1,9 @@
+work/
+results/
+results-stub/
+.pixi/
+.nextflow/
+.nextflow.log*
+busco_downloads/
+data/
+.git/
